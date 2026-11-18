@@ -1,7 +1,7 @@
 import { Controller, Get } from '@nestjs/common';
 import { SpacesService } from './spaces.service.js';
 
-@Controller('spaces')
+@Controller('/api/spaces')
 export class SpacesController {
   constructor(private spacesService: SpacesService) {}
 

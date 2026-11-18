@@ -12,5 +12,8 @@ import { SpaceUsers } from '../spaces/space-users.model.js';
   imports: [
     SequelizeModule.forFeature([User, Space, SpaceUsers]),
   ],
+  exports: [
+    UsersService,
+  ]
 })
 export class UsersModule {}

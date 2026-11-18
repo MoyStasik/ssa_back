@@ -8,10 +8,11 @@ import { SpacesService } from './spaces/spaces.service.js';
 import { SpacesModule } from './spaces/spaces.module.js';
 import { Space } from './spaces/spaces.model.js';
 import { SpaceUsers } from './spaces/space-users.model.js';
+import { AuthModule } from './auth/auth.module.js';
 
 @Module({
-  controllers: [SpacesController],
-  providers: [SpacesService],
+  controllers: [],
+  providers: [],
   imports: [
     ConfigModule.forRoot({
       envFilePath: '.env'
@@ -28,7 +29,7 @@ import { SpaceUsers } from './spaces/space-users.model.js';
     }),
     UsersModule,
     SpacesModule,
-
+    AuthModule,
   ]
 })
 export class AppModule {
