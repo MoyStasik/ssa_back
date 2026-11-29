@@ -23,8 +23,8 @@ export class AuthService {
   async validateUser({ email, password }: LoginUserDto) {
     const user = await this.usersService.getUser(email);
     if (user && user.password === password) {
-      const {password, ...result } = user;
-      return this.jwtService.sign(result)
+      const { password: _, ...result } = user.get({ plain: true });
+      return this.jwtService.sign(result);
     }
 
     return null;

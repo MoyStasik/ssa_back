@@ -18,4 +18,8 @@ export class UsersService {
   async getUser(email: string) {
     return await this.usersRepository.findOne({ where: { email: email } });
   }
+
+  async findById(id: number) {
+    return await this.usersRepository.findOne({ where: { id: id } });
+  }
 }
